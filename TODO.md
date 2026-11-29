@@ -19,3 +19,4 @@ After any change run `python3 tools/sync_status.py`.
 - [ ] T-014 | owner: you | Re-export Search Console (last 16 months + last 28 days) at the start of each month and upload it; first December data matters most
 - [x] T-015 | owner: you | Choose promotion mode for Elunara Numerology — chose "ask first" | done: 2026-11-29
 - [x] T-016 | owner: you | Confirm whether Traced Year 2027 keeps selling after 1 January 2027 — keeps selling through 2027 | done: 2026-11-29
+- [ ] T-017 | owner: claude | Build the 7 portfolio plugins in parallel (destiny-matrix, archetypes, pattern-breaker, year-review, values-compass, birthday-review, same-argument), then verify each
