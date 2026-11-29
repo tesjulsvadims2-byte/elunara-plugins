@@ -1,0 +1,48 @@
+{
+  "name": "elunara-same-argument",
+  "version": "0.1.0",
+  "description": "Free debrief by Elunara Sanctuary for the question \"why do we keep having the same argument?\": map a recurring argument from your own side, name the cycle, and get one different move, a blame-free opener and help preparing a calm conversation. Works for partners, family, friends and coworkers.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/quiz-v2?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_same_argument&utm_content=listing",
+  "keywords": [
+    "same argument",
+    "recurring arguments",
+    "same fight over and over",
+    "relationship conflict",
+    "communication",
+    "pursue withdraw",
+    "how to stop arguing",
+    "family arguments",
+    "conflict resolution",
+    "calm conversation",
+    "relationship patterns",
+    "self sabotage relationship"
+  ],
+  "interface": {
+    "displayName": "Elunara Same Argument Debrief",
+    "shortDescription": "Why the same fight returns",
+    "longDescription": "Keep having the same argument with a partner, parent, friend or coworker? Map the cycle from your side, see the pattern you're both caught in, and choose one different move for next time.\n\nWhat you can do:\n• Describe a recurring argument in your own words, no names needed.\n• See the cycle step by step: trigger, what you feel, what you do, what they seem to do, what happens next.\n• Find the need underneath for you, plus possible needs for them as guesses to check.\n• Name the pattern, such as pursue–withdraw, criticise–defend, scorekeeping or unspoken expectations.\n• Get one small different move and a short, blame-free opener to try.\n• Prepare a calm conversation: timing, one topic, listening back, a pause signal.\n\nIt only asks about your side of the argument. It never asks for the other person's name, birth date or private details, and it doesn't label or diagnose anyone.\n\nThis is a reflection tool, not therapy, counselling or mediation, and it can't predict or promise how a relationship will go. If you feel afraid of someone, or there is violence, threats or control, it will set the exercise aside and point you to support.\n\nMade by Elunara Sanctuary, which also offers a free quiz and report on relationship patterns at elunarasanctuary.com.",
+    "developerName": "Elunara Sanctuary",
+    "category": "Communication",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Why do we keep having the same argument? It's always about chores.",
+      "We have the same fight over and over. Help me see the pattern.",
+      "How do I stop arguing with my mom about the same thing?"
+    ],
+    "brandColor": "#7E40E7",
+    "websiteURL": "https://elunarasanctuary.com/quiz-v2",
+    "supportURL": "https://elunarasanctuary.com/contact",
+    "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+    "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+    "logo": "./assets/elunara-logo.svg",
+    "composerIcon": "./assets/elunara-logo.svg"
+  },
+  "skills": "./skills"
+}
