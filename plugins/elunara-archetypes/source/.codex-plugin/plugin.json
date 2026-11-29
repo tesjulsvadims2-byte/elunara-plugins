@@ -1,0 +1,51 @@
+{
+  "name": "elunara-archetypes",
+  "version": "0.1.0",
+  "description": "Free archetype companion by Elunara Sanctuary: a short in-chat reflection across the 12 archetypes with the reasoning shown, profiles with gifts, fears and shadow sides, plain explanations of Jungian ideas such as persona, shadow, projection and anima/animus, and gentle shadow-work journaling prompts.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/archetype-test?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_archetypes&utm_content=listing",
+  "keywords": [
+    "archetype test",
+    "jungian archetypes test",
+    "12 archetypes",
+    "jungian types",
+    "lover archetype",
+    "innocent archetype",
+    "everyman archetype",
+    "shadow self",
+    "shadow work prompts",
+    "shadow work journaling",
+    "persona and shadow",
+    "anima and animus",
+    "4 stages of anima",
+    "collective unconscious",
+    "Carl Jung"
+  ],
+  "interface": {
+    "displayName": "Elunara Archetypes",
+    "shortDescription": "Your gifts, fears and shadow",
+    "longDescription": "Explore the 12 archetypes, find which ones your answers lean toward, and understand their shadow sides with gentle, practical reflection.\n\nWhat you can do:\n• Take a short 8-question reflection in chat and see your leading and secondary archetype, with the reasoning for each answer shown.\n• Read clear profiles of all 12 archetypes: Innocent, Hero, Everyman, Caregiver, Ruler, Creator, Sage, Magician, Lover, Jester, Explorer and Rebel.\n• Learn what your shadow might look like, what you may push away, and one small way to integrate it.\n• Get 5 to 10 gentle shadow-work journaling prompts, with pacing tips.\n• Ask about Jungian ideas in plain words: persona, shadow, projection, anima and animus (including the 4 stages of anima), the collective unconscious and Jung's psychological types.\n\nOnly your answers to the reflection questions are needed. No name, email, birth date or account.\n\nArchetypes here are a lens for self-reflection, not a personality test result, diagnosis or therapy. Shadow work stays gentle and present-focused. For mental-health concerns, please talk to a qualified professional.\n\nMade by Elunara Sanctuary, which also offers a free archetype quiz and report on elunarasanctuary.com.",
+    "developerName": "Elunara Sanctuary",
+    "category": "Entertainment",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Which of the 12 archetypes am I? Give me a short archetype test.",
+      "What's my shadow? Give me 5 gentle shadow work prompts.",
+      "Explain the Jungian shadow, persona and the 4 stages of anima."
+    ],
+    "brandColor": "#7E40E7",
+    "websiteURL": "https://elunarasanctuary.com/archetype-test",
+    "supportURL": "https://elunarasanctuary.com/contact",
+    "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+    "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+    "logo": "./assets/elunara-logo.svg",
+    "composerIcon": "./assets/elunara-logo.svg"
+  },
+  "skills": "./skills"
+}
