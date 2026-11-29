@@ -10,5 +10,5 @@
 | 2026-11-29 | Give all 12 months free, compact | Demo/trial plugins are rejected; the product's value is depth and print, not withheld answers. |
 | 2026-11-29 | Life Path asks for birth year only on request | Data minimization (4.2a). Personal Year needs month + day only. |
 | 2026-11-29 | No compatibility or name numerology | Not in Elunara's products; keeps scope tight and data minimal. Revisit in a separate plugin. |
-| 2026-11-29 | SVG icon placeholder | Real logo not available in this environment (T-012). |
+| 2026-11-29 | Icon = tree mark from official logo, no wordmark, light rounded square | Text is unreadable at 48 px; navy tree vanishes on dark backgrounds without a light square. |
 | 2026-11-29 | Personal Day uses PM + calendar day | Common convention; not on website; labelled as a convention in chat. |

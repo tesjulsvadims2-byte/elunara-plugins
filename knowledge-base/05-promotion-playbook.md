@@ -22,13 +22,21 @@ The rules (`02-rules-and-limits.md` §5) allow a plugin to *inform* about a prod
 | Minors | If the user says they are under 18, don't mention the product (Elunara purchases are 18+). |
 | Honest framing | Say it's Elunara's product. Name it by its real name (e.g. "Traced Year"). Never imply the chat produced or delivered the paid files. |
 
+## Link targets
+| Product | Link to | Never link to |
+|---|---|---|
+| Traced Year | `/2027-planner` | `/2027-planner/start`, checkout |
+| Archetype + Matrix (Full Access) | `/quiz-v2` — the **free** quiz and report; best target because nothing is sold there | `/checkout`, `/pricing` |
+
+For Product B, the plugin points to the free quiz, never to the paid protocol directly. The site's own funnel handles the offer.
+
 ## Link format
 ```
 https://elunarasanctuary.com/<info-page>?utm_source=chatgpt&utm_medium=plugin&utm_campaign=<plugin-slug>&utm_content=<moment>
 ```
 - `utm_content` values: `full_year`, `monthly_plan`, `printable`, `deeper`, `product_question`, `listing`.
 - Never put names, dates or goals in URLs.
-- Known issue (2026-11-29): the site strips query strings after load. Fix tracked in project `TODO.md`.
+- The site captures UTMs (first + last touch) but drops any other query parameter. Use UTMs only.
 
 ## Wording pattern (adapt, don't copy blindly)
 > "If you'd like this as a full printable year — a personal forecast with a reading and one action for each month — Elunara's **Traced Year** is built for that. You can see a sample on the website: [Traced Year 2027](link)."

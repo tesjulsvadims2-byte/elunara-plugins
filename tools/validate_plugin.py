@@ -56,7 +56,7 @@ def check_image(root, rel, field):
     if ext == ".png":
         w, h = struct.unpack(">II", p.read_bytes()[16:24])
     elif ext == ".svg":
-        t = p.read_text()
+        t = re.search(r"<svg\b[^>]*>", p.read_text()).group(0)
         vb = re.search(r'viewBox="\s*[\d.]+\s+[\d.]+\s+([\d.]+)\s+([\d.]+)"', t)
         wm, hm = re.search(r'\swidth="([\d.]+)"', t), re.search(r'\sheight="([\d.]+)"', t)
         if wm and hm:

@@ -1,13 +1,15 @@
 # Elunara facts
 
+Short reference. Full product detail (funnels, methods, audience, content assets, demand data): `09-product-context.md`.
+
 Checked 2026-11-29 (R-000, Part C). Re-check prices and offers before any listing change — but remember plugins never show prices.
 
 ## Products
 | Product | What it is | Info page | Checkout (never link) |
 |---|---|---|---|
 | **Traced Year 2027** | Personal 2027 numerology forecast PDF (year overview + 12 monthly readings tied to one goal), printable workbook (colour + printer-friendly, Letter + A4), shared 2027 numerology guide. Digital only, one payment, no subscription, access doesn't expire. 18+. | `https://elunarasanctuary.com/2027-planner` | `/2027-planner/start` |
-| Free archetype quiz + report | Free quiz | `/quiz-v2` | — |
-| Full Access: 7-Module Premium Map + 90-Day Protocol | One payment, no subscription; AI-generated daily tasks | `/pricing` | via `/quiz-v2` |
+| Free Archetype + Matrix of Destiny quiz + free report | Free, ~8 min, collects birth date, name, email | `/quiz-v2` (free — good plugin link target) | — |
+| Full Access: 7-module Premium Map + adaptive 90-Day Protocol | One payment, no subscription ($19.99 standard; $4.99 within 24 h of first viewing the free report) | `/how-it-works` | `/checkout`, `/pricing` |
 
 Not sold: Life Path, name numerology, compatibility, gift products.
 
@@ -25,7 +27,7 @@ Inputs: birth month, birth day, focus (Money / Work / Relationships / Creativity
 | Body text | `#1E293B` |
 | Background | `#FDFCFF`; dark navy panels |
 | Fonts | Manrope (headings), Inter (body) |
-| Logo | Line-drawn tree with crown and roots in a thin ring; "ELUNARA / SANCTUARY" small caps. 2027 pages add "TRACED YEAR" wordmark. |
+| Logo | Circular tree (navy, violet, blue, gold) + "ELUNARA / SANCTUARY" wordmark. Source: site repo `public/brand/logo_14_main.svg`. Plugin icon = tree mark only on a near-white rounded square (`plugins/elunara-numerology/source/assets/elunara-logo.svg`). |
 | Voice | Plain, measured, unmystical. Short sentences, British spelling, hedged verbs ("offers", "suggests"). Disclaims prediction. |
 
 Standard disclaimer (site): "Elunara uses numerology as a reflective framework, not a prediction or professional assessment. You remain responsible for your choices. For medical, mental-health, legal or financial decisions, use a qualified professional."
@@ -40,6 +42,8 @@ Standard disclaimer (site): "Elunara uses numerology as a reflective framework, 
 | Support | `support@elunarasanctuary.com`, `/contact` form, 24–48 h. |
 
 ## Website issues that affect plugins
-- UTM query string is stripped after page load; `/start` link doesn't carry it.
+- The visible URL is cleaned after load, but the site **does capture UTMs first** (first + last touch, into Stripe metadata). Only non-UTM query parameters are lost. Visits tagged `utm_source=chatgpt` are reported as channel `utm:chatgpt`; there is no dedicated ChatGPT channel rule.
+- `public/llms.txt` (retired $3.99→$29.99/month membership) and `public/pricing.md` ($27) are stale; AI answer engines read them.
+- `/how-it-works` has factual errors (wrong archetype names, "clinical framework", "under 3 minutes").
 - "$10,000–$100,000+ wrong decision" line, unsourced "4.9/5", "50,000+", "uncomfortably accurate" — reviewers may see these on linked pages.
 - No page mentions a ChatGPT companion.

@@ -12,6 +12,7 @@ Source of truth for building Elunara ChatGPT plugins. Every fact carries a sourc
 | `06-elunara-facts.md` | Products, brand, policies, website facts |
 | `07-numerology-method.md` | The one calculation method all plugins use (matches the website) |
 | `08-lessons-learned.md` | Mistakes, surprises, changed rules |
+| `09-product-context.md` | **Both Elunara products in depth** (self-contained; paste into any AI chat for brainstorming) |
 | `sources.md` | Every source URL and when it was last checked |
 
 Last full review: 2026-11-29 (from research R-000).

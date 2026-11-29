@@ -39,8 +39,8 @@
     "supportURL": "https://elunarasanctuary.com/contact",
     "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
     "termsOfServiceURL": "https://elunarasanctuary.com/terms",
-    "logo": "./assets/elunara-icon.svg",
-    "composerIcon": "./assets/elunara-icon.svg"
+    "logo": "./assets/elunara-logo.svg",
+    "composerIcon": "./assets/elunara-logo.svg"
   },
   "skills": "./skills"
 }

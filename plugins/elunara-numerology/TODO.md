@@ -18,8 +18,8 @@ After any change run `python3 tools/sync_status.py`.
 - [ ] T-009 | owner: you | Find which account owns plugin ID plugins_6b0c14fa39148191b344de8bbab79005 (open chatgpt.com/plugins/plugins_6b0c14fa39148191b344de8bbab79005 signed in) and tell Claude
 - [ ] T-010 | owner: you | Verify developer identity at platform.openai.com → Settings → Organization → General (Individual unless Elunara Inc. is a registered company with documents)
 - [ ] T-011 | owner: you | Decide: update existing plugin or first submission, based on T-009 | blocked-by: T-009
-- [ ] T-012 | owner: you | Send the real Elunara tree logo (square SVG, or PNG ≥512 px)
-- [ ] T-013 | owner: claude | Swap in the real logo and re-package | blocked-by: T-012
+- [x] T-012 | owner: you | Send the real Elunara tree logo (square SVG, or PNG ≥512 px) — found in site repo public/brand/logo_14_main.svg | done: 2026-11-29
+- [x] T-013 | owner: claude | Swap in the real logo (tree mark, no wordmark) and re-package | blocked-by: T-012 | done: 2026-11-29
 - [ ] T-014 | owner: you | Install 0.3.0 privately and run tests/conversation-tests.md; paste results to Claude | blocked-by: T-009
 - [ ] T-015 | owner: claude | Fix any test failures, bump to 0.3.1, re-package | blocked-by: T-014
 - [ ] T-016 | owner: you | Publish website-drafts.md changes: /privacy plugin section + retention, /terms entity + age + planner/plugin, companion section on /2027-planner
