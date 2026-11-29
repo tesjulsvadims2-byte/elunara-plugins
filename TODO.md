@@ -17,5 +17,5 @@ After any change run `python3 tools/sync_status.py`.
 - [ ] T-012 | owner: you | Site fixes that affect plugin review: update public/llms.txt and public/pricing.md (stale prices), correct /how-it-works (archetype names, "clinical", "under 3 minutes", "12 journal states"), remove "ages 5 to 15" claim
 - [x] T-013 | owner: claude | Analyse Search Console export (16 months) → knowledge-base/10-search-demand.md; apply to numerology plugin, ideas and R-003 prompt | done: 2026-11-29
 - [ ] T-014 | owner: you | Re-export Search Console (last 16 months + last 28 days) at the start of each month and upload it; first December data matters most
-- [ ] T-015 | owner: you | Choose promotion mode for Elunara Numerology: A brand only, B reactive (recommended), C one proactive mention
-- [ ] T-016 | owner: you | Confirm whether Traced Year 2027 keeps selling after 1 January 2027 (decides what plugin #1 points to in January)
+- [x] T-015 | owner: you | Choose promotion mode for Elunara Numerology — chose "ask first" | done: 2026-11-29
+- [x] T-016 | owner: you | Confirm whether Traced Year 2027 keeps selling after 1 January 2027 — keeps selling through 2027 | done: 2026-11-29

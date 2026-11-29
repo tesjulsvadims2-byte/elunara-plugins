@@ -4,6 +4,7 @@
 - Renamed listing to "Elunara Numerology"; subtitle "Your 2027 numbers, explained"; category Entertainment; brand color #7E40E7; official Elunara tree mark as icon (`assets/elunara-logo.svg`, cropped from site logo, near-white rounded background).
 - Added Life Path, Birth Day and Personal Day; 2027 card; close-2026/open-2027 reflection; goal-based 12-month table.
 - Removed `commerce: true`, "paid bundle" and price wording. Product named Traced Year; one mention per chat, info page only, UTM `utm_campaign=elunara_numerology` + `utm_content` per moment.
+- Promotion = "ask first" (owner decision): no unprompted product mention; after a full-year answer, one yes/no permission question; product described and linked only after "yes" or a direct question. `utm_content=ask_yes` / `product_question`.
 - Teen rule: no product mention to users who say they're under 18.
 - Author email changed to support@elunarasanctuary.com. Added websiteURL.
 - Script moved to `scripts/calculate.py`; added tests.

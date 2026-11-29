@@ -6,7 +6,7 @@ Validated by R-003 (two independent research runs, 2026-11-29). Earlier 13-idea 
 ## Portfolio rules
 1. **Each plugin answers a different user question.** No two plugins overlap. A cluster of look-alike plugins risks "spam / copycat" and "advertising vehicle" findings.
 2. **"Elunara …" prefix** on every display name (one verified publisher). Never add "Plugin" to the name.
-3. **Promotion mode B (reactive) by default.** OpenAI bans selling digital products "directly or indirectly (for example, through freemium upsells)". Plugins earn traffic by being the best free tool; they mention Elunara products only when asked.
+3. **Promotion mode D (ask first) by default; B (reactive) as fallback.** OpenAI bans selling digital products "directly or indirectly (for example, through freemium upsells)". Plugins earn traffic by being the best free tool; they mention Elunara products only when asked.
 4. **Launch one at a time.** Use reviewer feedback from each approval on the next.
 5. **Lean into the GPT retirement (11 Dec 2026).** Most competition in our topics is custom GPTs; the Plugin Directory is thin.
 
@@ -41,4 +41,4 @@ Validated by R-003 (two independent research runs, 2026-11-29). Earlier 13-idea 
 | Oct–Dec 2027 | #1 → 2028 update; #3 relaunch | Universal Year 2028 = 3; Traced Year 2028 if built |
 
 ## After 1 January 2027 (plugin #1)
-Traced Year 2027's sales window may end with the year (countdown disappears; check with the owner). If so, #1 stays useful (Personal Year works for any year) and its reactive product answer switches to the free calculator / quiz until a 2028 product exists.
+Traced Year 2027's sales window may end with the year (countdown disappears; check with the owner). Owner confirmed (2026-11-29): Traced Year keeps selling through 2027, so #1 keeps pointing to /2027-planner. Otherwise #1 would stay useful (Personal Year works for any year) and its reactive product answer switches to the free calculator / quiz until a 2028 product exists.

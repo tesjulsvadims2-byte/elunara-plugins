@@ -9,9 +9,10 @@ OpenAI bans selling digital products "directly or indirectly (for example, throu
 |---|---|---|---|
 | **A. Brand only** | Listing says "Made by Elunara Sanctuary" + websiteURL. In chat, never mentions products. Links only to free Elunara articles/calculators when they genuinely help. | Lowest | Low (brand awareness, site visits) |
 | **B. Reactive** | As A, plus: if the user asks about Elunara or how to go deeper, answer honestly with the info-page link. Never brings it up first. | Low | Medium |
+| **D. Ask first** ✅ chosen for Elunara Numerology | As B, plus: after a complete full-year answer, ask once "Would you like to know about a printable, done-for-you version of this plan? (yes/no)" — no product name or link. Describe and link only after "yes". | Low–medium (consent-based) | Medium–high |
 | **C. One proactive mention** | As B, plus one unprompted mention per chat at a relevant moment. | Medium–high (may be read as an upsell) | Highest |
 
-Default for first submissions: **B (reactive)**. Move to C only after an approval, if at all.
+Default for first submissions: **D (ask first)** — owner decision 2026-11-29. Fallback if a reviewer objects: B. Avoid C.
 
 ## The model: "useful first, one honest pointer"
 1. The plugin fully answers the user for free. No gating, no "preview only".

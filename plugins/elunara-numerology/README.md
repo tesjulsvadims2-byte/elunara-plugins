@@ -17,7 +17,7 @@ Free numerology companion in ChatGPT. Promotes **Traced Year 2027** (elunarasanc
 ## What 0.3.0 does
 - 2027 Personal Year, Personal Months (12-month table), Personal Day, Life Path (birth year only when asked), Birth Day.
 - Formats: 2027 card, goal plan, close-2026/open-2027, monthly/daily check-in.
-- Traced Year: max one mention per chat, only when relevant, no prices, info-page link with UTM `utm_campaign=elunara_numerology`.
+- Traced Year: "ask first" — after a full-year answer the plugin asks once whether the user wants to hear about a printable, done-for-you version; it describes and links (info page, UTM `utm_campaign=elunara_numerology`) only after "yes" or a direct question. No prices.
 - Teen-safe, no data sent anywhere, no predictions or licensed advice.
 
 ## Folder map

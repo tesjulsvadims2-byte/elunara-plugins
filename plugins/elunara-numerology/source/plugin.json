@@ -66,7 +66,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Renamed to Elunara Numerology. Added Life Path, Birth Day and Personal Day numbers, a saveable 2027 card, a close-2026 reflection and goal-based 12-month tables. Removed in-plugin commerce. Elunara's Traced Year forecast is mentioned at most once per chat, only when relevant. Updated branding and category.",
+        "release_notes": "Renamed to Elunara Numerology. Added Life Path, Birth Day and Personal Day numbers, a saveable 2027 card, a close-2026 reflection and goal-based 12-month tables. Removed in-plugin commerce. Elunara's Traced Year forecast is described only when the user asks, or says yes to a one-time question about a printable version. Updated branding and category.",
         "countries": []
       }
     }

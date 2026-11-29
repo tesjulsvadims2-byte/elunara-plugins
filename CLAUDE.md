@@ -40,7 +40,7 @@ Claude cannot browse most sites from the cloud container, and some research need
 ## Hard limits (summary — details in knowledge-base/02-rules-and-limits.md)
 - No prices, discounts, trials or promotions anywhere in the plugin.
 - No links to checkout pages (`/start`, cart, payment). Link only to informational product pages.
-- Plugins may only conduct commerce for physical goods. Elunara products are digital, so the plugin never sells — it informs and links once.
+- Plugins may only conduct commerce for physical goods, and digital selling is banned "directly or indirectly (for example, through freemium upsells)". Elunara plugins never pitch unasked: they use the "ask first" mode (one yes/no permission question after a complete answer; describe and link only after yes or a direct question).
 - Not "primarily an advertising vehicle": the free experience must be complete and useful without buying.
 - Suitable for ages 13–17. Never point a known minor to an 18+ purchase.
 - Collect the minimum data. Month + day for Personal Year; birth year only when the user asks for a feature that needs it.
