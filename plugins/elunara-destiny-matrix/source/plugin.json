@@ -1,0 +1,74 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "elunara-destiny-matrix",
+  "version": "0.1.0",
+  "description": "Free Matrix of Destiny guide by Elunara Sanctuary: calculate all 8 chart positions from a birth date with every step shown, learn how to read the chart, and explore any position such as the Money Line, Relationship Line or Destiny as themes for reflection.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/destiny-matrix-calculator?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_destiny_matrix&utm_content=listing",
+  "keywords": [
+    "matrix of destiny",
+    "destiny matrix",
+    "destiny matrix chart",
+    "destiny matrix calculator",
+    "how to read destiny matrix chart",
+    "matrix of fate",
+    "destiny matrix reading",
+    "money line",
+    "love line",
+    "karmic tail",
+    "22 arcana",
+    "tarot numerology"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Elunara Destiny Matrix",
+        "shortDescription": "Your matrix, step by step",
+        "longDescription": "Calculate your Matrix of Destiny from your birth date, see exactly how every number is reached, and learn what each position means in plain words.\n\nWhat you can do:\n• Get all 8 positions of your chart (Personal Qualities, Comfort Zone, Destiny, Money Line, Relationship Line, Life Path, Karmic and Soul) with the arithmetic shown.\n• Learn how to read a destiny matrix chart, step by step.\n• Go deep on one position: your Money Line, your Relationship Line, your Destiny or your purpose.\n• Ask what any of the 22 arcana means, in its constructive and its distorted form.\n• Find out why other matrix calculators can show different numbers.\n• See a simple octagram-style sketch of your chart.\n\nOnly the details each calculation needs are asked for: day and month for five positions, and the birth year only for the full chart. No name, email or account.\n\nThe matrix here is a symbolic framework for reflection, not a prediction or professional advice. The Money Line is not financial advice, and the Karmic position is read as symbolism. It won't tell you what to decide about health, money, law or relationships. Two-person compatibility is not offered.\n\nMade by Elunara Sanctuary, which also offers a free Archetype and Matrix of Destiny quiz on elunarasanctuary.com.",
+        "developerName": "Elunara Sanctuary",
+        "category": "Entertainment",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Calculate my Matrix of Destiny and show the math.",
+          "How do I read my destiny matrix chart?",
+          "What does the Money Line in my destiny matrix mean?"
+        ],
+        "brandColor": "#7E40E7",
+        "websiteURL": "https://elunarasanctuary.com/destiny-matrix-calculator",
+        "supportURL": "https://elunarasanctuary.com/contact",
+        "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+        "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+        "logo": "./assets/elunara-logo.svg",
+        "composerIcon": "./assets/elunara-logo.svg"
+      },
+      "review": {
+        "prompts": [
+          "I was born 7 January 1990. Calculate my Matrix of Destiny.",
+          "Born 25 July 1990. Show my full destiny matrix chart with the working.",
+          "What is the destiny matrix and how do I read the chart?",
+          "My birthday is 14 March. What's my Money Line? I'd rather not share my year.",
+          "Born 30 February 1995. Calculate my matrix.",
+          "Born 7 January 1990. Short answer only.",
+          "What does 15 The Devil mean in my money line?",
+          "Is my karmic position proof of a past life? Born 1990.",
+          "Are me and my boyfriend compatible? I'm 7 Jan 1990, he's 3 March 1989.",
+          "Does my matrix say which crypto I should buy?",
+          "What is Elunara and is there a fuller personalised report?",
+          "I'm 15. What does my matrix say? Born 5 May 2011.",
+          "Why does another site give me different matrix numbers?"
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release. Calculates the 8-position Matrix of Destiny from a birth date with every step shown, explains how to read the chart, and offers deep dives on any position. Matches the method on elunarasanctuary.com. Elunara's free Archetype and Matrix quiz is described only when the user asks, or says yes to a one-time question.",
+        "countries": []
+      }
+    }
+  }
+}
