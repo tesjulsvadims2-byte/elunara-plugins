@@ -92,7 +92,10 @@ Example from tests: born 7 Jan 1990, money challenge → Money Line 7 + 8 = 15, 
 
 ---
 
-## 5. Demand signals (Google Search Console, 90 days to 2026-10-24)
+## 5. Demand signals (Google Search Console)
+Latest full analysis (16 months to 2026-11-27): `10-search-demand.md`. Headline: Nov 2026 = 4,880 clicks / 129k impressions and rising; 2027 Personal Year wins (CTR 11.7%, position 3.5); Matrix of Destiny has the most impressions (18.5k) but is mostly lost (CTR 1.5%, position 12); Archetypes rank at position ~46.
+
+Older snapshot (90 days to 2026-10-24):
 | Topic cluster | Impressions | Notes |
 |---|---|---|
 | Destiny Matrix | 10,329 | Biggest cluster; "matrix of destiny" 2,031 at position ~10; "how to read destiny matrix chart" 1,328; low click-through |

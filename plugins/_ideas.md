@@ -12,6 +12,12 @@ OpenAI can remove plugins "at any time for any reason", and a cluster of near-id
 ## Scoring (1–5)
 Demand = search/ChatGPT intent · Fit = how naturally it leads to a product · Risk = review/safety risk (5 = safest) · Effort = build effort (5 = easiest).
 
+## Search Console check (2026-11-29, `knowledge-base/10-search-demand.md`)
+- Confirms #1 (2027 Personal Year: site's best cluster) and #2 (Matrix of Destiny: biggest demand, mostly lost).
+- Supports #5 (matrix compatibility page 5.4k impressions; "life path 11 love life") and #7 ("what to expect in 2027", "2027 meaning", "word of the year 2027").
+- Archetypes (#3) have demand but the site ranks ~46: a plugin is a channel where SEO isn't working.
+- "Lucky days 2027" demand exists: handle inside #1 as planning days, never as a lucky-days plugin.
+
 ## Ideas
 
 | # | Plugin (working name) | Distinct job | Promotes | Free hook link | Demand | Fit | Risk | Effort | Notes |

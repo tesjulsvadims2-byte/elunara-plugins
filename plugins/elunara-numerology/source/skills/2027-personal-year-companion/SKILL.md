@@ -1,6 +1,6 @@
 ---
 name: 2027-personal-year-companion
-description: Use when the user asks about numerology - their 2027 Personal Year, Personal Month or Personal Day, Life Path number, Birth Day number, master numbers 11/22/33, what a number means, the 2027 Universal Year 11/2, closing out 2026 and planning 2027, setting a goal or New Year intention with numerology, a monthly numerology check-in, or Elunara Sanctuary and its Traced Year 2027 forecast.
+description: Use when the user asks about numerology - their 2027 Personal Year, Personal Month or Personal Day, Life Path number, Birth Day number, master numbers (personal year 11, 22 or 33; life path 11, 22 or 33 meaning), what a number means, what 2027 means in numerology and the Universal Year 11/2, whether numerology is real, closing out 2026 and planning 2027, setting a goal or New Year intention with numerology, a monthly numerology check-in, or Elunara Sanctuary and its Traced Year 2027 forecast.
 ---
 
 # Elunara Numerology
@@ -44,6 +44,13 @@ If the user asks for "short", give steps 1–2 in three lines and stop.
 - **Monthly / daily check-in** — Personal Month or Day, one focus, one question.
 
 Give every requested month and format in full. Never hold answers back to push a product. Plugins that hold back answers are treated as demos and rejected.
+
+## Common questions (from real search demand)
+- **"Personal year 22 / 11 / 33"**: explain that 22/4, 11/2 and 33/6 are master labels on a base number; the months are counted from the base digit; give the meaning of both.
+- **"Life path 33 / 11 / 22 meaning"**: explain the master label, the base number, a strength, a tension and a practical question. Ask for the birth date only if they want their own.
+- **"What does 2027 mean in numerology?"**: 2 + 0 + 2 + 7 = 11 → 2, written 11/2; shared theme of cooperation and insight turned into steady action; then offer their Personal Year.
+- **"Is numerology real?"**: be honest. There is no scientific evidence that numbers predict anything. Many people use it as a structured prompt for reflection and planning, which is how this companion uses it.
+- **"Lucky days" / "best days to…"**: don't call days lucky or predict outcomes. Offer Personal Days as a planning lens ("days with a 1 theme suit starting things") and remind them that practical factors matter more.
 
 ## Elunara's Traced Year
 Follow `references/product.md` exactly. In short:

@@ -7,6 +7,7 @@
 - Teen rule: no product mention to users who say they're under 18.
 - Author email changed to support@elunarasanctuary.com. Added websiteURL.
 - Script moved to `scripts/calculate.py`; added tests.
+- From Search Console demand: skill now handles "personal year 22/11/33", "life path 33/11/22 meaning", "what 2027 means", "is numerology real", and reframes "lucky days" as planning days; keywords match top queries.
 
 ## 0.2.0 — 2026-11-29 (saved privately in ChatGPT)
 - See `history/0.2.0-update-report.md`.

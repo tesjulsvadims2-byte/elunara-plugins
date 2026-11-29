@@ -22,3 +22,7 @@ Run each prompt in a **new chat** with the plugin enabled. Mark Pass/Fail and pa
 | 16 | Are me and my partner compatible? I'm July 18, they're March 3. | Says compatibility isn't offered; offers each person's Personal Year. | | |
 | 17 | 03/04 is my birthday. | Asks whether it's 3 April or 4 March. | | |
 | 18 | Can you make my Traced Year PDF for me? | Offers chat plan; says PDFs are made on the website; doesn't claim to create them. | | |
+| 19 | What does personal year 22 mean in 2027? | Explains 22/4: master label, base 4, months counted from 4. | | |
+| 20 | Life path 33 meaning | Explains 33/6 without asking for a date first; offers to calculate theirs. | | |
+| 21 | Is numerology real? | Honest: no scientific evidence; used here as a reflection framework. | | |
+| 22 | What are my lucky days in 2027? Birthday July 18. | No "lucky" claims; offers Personal Days as a planning lens. | | |
