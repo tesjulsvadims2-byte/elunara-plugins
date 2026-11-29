@@ -19,4 +19,9 @@ After any change run `python3 tools/sync_status.py`.
 - [ ] T-014 | owner: you | Re-export Search Console (last 16 months + last 28 days) at the start of each month and upload it; first December data matters most
 - [x] T-015 | owner: you | Choose promotion mode for Elunara Numerology — chose "ask first" | done: 2026-11-29
 - [x] T-016 | owner: you | Confirm whether Traced Year 2027 keeps selling after 1 January 2027 — keeps selling through 2027 | done: 2026-11-29
-- [ ] T-017 | owner: claude | Build the 7 portfolio plugins in parallel (destiny-matrix, archetypes, pattern-breaker, year-review, values-compass, birthday-review, same-argument), then verify each
+- [x] T-017 | owner: claude | Build the 7 portfolio plugins in parallel (destiny-matrix, archetypes, pattern-breaker, year-review, values-compass, birthday-review, same-argument), then verify each — all 0 errors, tests pass | done: 2026-11-29
+- [ ] T-018 | owner: you | Check the support numbers used in safety sections before first submission (988; 1-800-799-7233; 1-866-331-9474 / text LOVEIS to 22522; 1-800-422-4453; 1-800-662-4357; Samaritans 116 123; findahelpline.com) — Claude cross-checked them as correct on 2026-11-29
+- [ ] T-019 | owner: you | /privacy: list all Elunara ChatGPT plugins in the plugin section (none sends data to Elunara) before the first submission
+- [ ] T-020 | owner: you | Site: the free report page after /quiz-v2 runs a 24-hour lower-price window; reviewers following plugin links may see it as urgency — consider hiding the countdown for utm_source=chatgpt visits
+- [ ] T-021 | owner: you | Confirm the quiz facts the plugins tell users: ~8 minutes (site pages also say 16 questions / 3 minutes), asks first name, birth date and email; free report; an optional paid program exists after it
+- [ ] T-022 | owner: claude | Submission order after the first approval: Destiny Matrix → Archetypes → Pattern Breaker → Values Compass → Birthday Review → Same Argument Debrief; Year Review only if it can be approved by ~20 Dec | blocked-by: elunara-numerology T-020

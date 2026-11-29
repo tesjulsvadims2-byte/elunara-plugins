@@ -12,16 +12,16 @@ Validated by R-003 (two independent research runs, 2026-11-29). Earlier 13-idea 
 
 ## Final portfolio (after R-003)
 
-| # | Plugin | User question it owns | Absorbs | Leads to | Competitor plugins | Demand evidence | Risk | Status |
+| # | Plugin | User question it owns | Absorbs | Leads to | Competitor plugins | Demand evidence | Risk | Status (2026-11-29) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | **Elunara Numerology** | "What's my Personal Year / Life Path / what does 2027 mean?" | Method checker, monthly focus, 2027 master-year guide (11/2) | Traced Year | 2 (Astera Oracle, Evelyn Tarot) | GSC: best cluster (2,146 clicks, pos 3.5) | Low | 0.3.0 built |
-| 2 | **Elunara Destiny Matrix** | "Calculate and explain my Matrix of Destiny" | — | Free quiz → Full Access | 2 (Matriz del Destino ES, Astro Scope) | GSC: most impressions (18.5k), CTR 1.5% | Medium (Money Line ≠ financial advice; karmic = symbolism) | Next |
-| 3 | **Elunara Year Review** | "Help me close the year and plan the next" (numerology optional) | Life audit (as a mode) | Traced Year | 0 plugins | "year end reflection", "new year reset"; GSC "what to expect in 2027" | Low | Only if approved by ~20 Dec; else Nov 2027 |
-| 4 | **Elunara Archetypes** | "Which of the 12 archetypes am I? What's my shadow?" | Shadow work (light, non-clinical), Jungian tutor | Free quiz | 0 plugins ("Archetype Explorer" name taken by a GPT) | Autocomplete deep; GSC pos ~46 (plugin reaches where SEO doesn't) | Low–medium | Feb 2027 |
-| 5 | **Elunara Pattern Breaker** | "Why do I keep repeating this?" (money, career, relationships, time, purpose — **no health mode**) | Money reflection, career compass | Free quiz | 0 plugins | "why do i self sabotage" + variants | Medium (no diagnosis, crisis routing, teen-safe) | Mar 2027, after 2 approvals |
-| 6 | **Elunara Values Compass** | "What are my core values and am I living by them?" | — | Free quiz (Purpose) | 0 plugins | "core values test/quiz/assessment" | Low | Apr 2027 |
-| 7 | **Elunara Birthday Review** | "Help me look back on my year since my last birthday" | Quarterly review (mode) | Traced Year 2028 / quiz | 0 plugins | "birthday reflection questions/prompts" | Low | May 2027 |
-| 8 | **Same Argument Debrief** (working name) | "Why do we keep having the same argument?" — one person's view, no partner data | Replaces two-person Relationship Mirror for now | Free quiz (Relationships) | Compatibility plugins exist; none for this angle | Autocomplete "why do we keep having the same argument" | Low–medium | Sep 2027 |
+| 2 | **Elunara Destiny Matrix** | "Calculate and explain my Matrix of Destiny" | — | Free quiz → Full Access | 2 (Matriz del Destino ES, Astro Scope) | GSC: most impressions (18.5k), CTR 1.5% | Medium (Money Line ≠ financial advice; karmic = symbolism) | **0.1.0 built** (submit in this order) |
+| 3 | **Elunara Year Review** | "Help me close the year and plan the next" (numerology optional) | Life audit (as a mode) | Traced Year | 0 plugins | "year end reflection", "new year reset"; GSC "what to expect in 2027" | Low | **0.1.0 built** (submit in this order) |
+| 4 | **Elunara Archetypes** | "Which of the 12 archetypes am I? What's my shadow?" | Shadow work (light, non-clinical), Jungian tutor | Free quiz | 0 plugins ("Archetype Explorer" name taken by a GPT) | Autocomplete deep; GSC pos ~46 (plugin reaches where SEO doesn't) | Low–medium | **0.1.0 built** (submit in this order) |
+| 5 | **Elunara Pattern Breaker** | "Why do I keep repeating this?" (money, career, relationships, time, purpose — **no health mode**) | Money reflection, career compass | Free quiz | 0 plugins | "why do i self sabotage" + variants | Medium (no diagnosis, crisis routing, teen-safe) | **0.1.0 built** (submit in this order) |
+| 6 | **Elunara Values Compass** | "What are my core values and am I living by them?" | — | Free quiz (Purpose) | 0 plugins | "core values test/quiz/assessment" | Low | **0.1.0 built** (submit in this order) |
+| 7 | **Elunara Birthday Review** | "Help me look back on my year since my last birthday" | Quarterly review (mode) | Traced Year 2028 / quiz | 0 plugins | "birthday reflection questions/prompts" | Low | **0.1.0 built** (submit in this order) |
+| 8 | **Same Argument Debrief** (working name) | "Why do we keep having the same argument?" — one person's view, no partner data | Replaces two-person Relationship Mirror for now | Free quiz (Relationships) | Compatibility plugins exist; none for this angle | Autocomplete "why do we keep having the same argument" | Low–medium | **0.1.0 built** (submit in this order) |
 
 **Dropped:** Daily Practice Coach (CBT/DBT-like protocol is too close to treatment). **Later:** two-person Relationship Mirror (third-party data; wait for a two-person product). **Rejected:** angel numbers, tarot, horoscopes, predictions, "lucky days".
 

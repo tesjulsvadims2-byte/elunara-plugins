@@ -12,6 +12,21 @@ ChatGPT plugins that help people for free and introduce Elunara Sanctuary produc
 | Run a research task | `research/R-NNN-*/prompt.md` |
 | Start a new plugin | `templates/skills-only-plugin/` + `knowledge-base/03-build-steps.md` |
 
+## Plugins
+
+| Plugin | Folder | Version | Points to (ask first) | Status |
+|---|---|---|---|---|
+| Elunara Numerology | `plugins/elunara-numerology` | 0.3.0 | Traced Year 2027 | Built — waiting on account + live tests |
+| Elunara Destiny Matrix | `plugins/elunara-destiny-matrix` | 0.1.0 | Free quiz | Built |
+| Elunara Year Review | `plugins/elunara-year-review` | 0.1.0 | Traced Year 2027 | Built (seasonal) |
+| Elunara Archetypes | `plugins/elunara-archetypes` | 0.1.0 | Free quiz | Built |
+| Elunara Pattern Breaker | `plugins/elunara-pattern-breaker` | 0.1.0 | Free quiz | Built |
+| Elunara Values Compass | `plugins/elunara-values-compass` | 0.1.0 | Free quiz | Built |
+| Elunara Birthday Review | `plugins/elunara-birthday-review` | 0.1.0 | Traced Year 2027 | Built |
+| Elunara Same Argument Debrief | `plugins/elunara-same-argument` | 0.1.0 | Free quiz | Built |
+
+Upload ZIPs are in each plugin's `dist/`. None is tested live or submitted yet.
+
 ## How the sync works
 
 1. Every task lives as one line in a `TODO.md` (project root or plugin folder).
