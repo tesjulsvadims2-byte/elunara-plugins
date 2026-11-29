@@ -1,0 +1,75 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "elunara-birthday-review",
+  "version": "0.1.0",
+  "description": "Free birthday review by Elunara Sanctuary: look back on the year since your last birthday with guided reflection questions, sum it up in a sentence, and plan your next year of life with themes, one goal and dated birthday-to-birthday check-ins. Includes a quarterly review mode and an optional numerology layer.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/2027-planner?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_birthday_review&utm_content=listing",
+  "keywords": [
+    "birthday reflection questions",
+    "birthday reflection prompts",
+    "birthday journal prompts",
+    "questions to ask yourself on your birthday",
+    "birthday goals",
+    "new age goals",
+    "birthday review",
+    "half-birthday check-in",
+    "personal quarterly review",
+    "quarterly review questions",
+    "year in review",
+    "goal setting",
+    "Personal Year"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Elunara Birthday Review",
+        "shortDescription": "Look back, plan your next year",
+        "longDescription": "Look back on the year since your last birthday, sum it up in one sentence, and plan your next year of life with a few dated check-ins.\n\nWhat you can do:\n• Answer a quick (5) or deep (about 12) set of birthday reflection questions: highlights, what changed, lessons, people, and what to leave behind.\n• Get a short \"year in a sentence\" summary built from your own answers.\n• Choose 1 to 3 themes and one goal for the year ahead, with a first step and a clear \"done when\".\n• Get a birthday-to-birthday check-in plan: dates at 3, 6 and 9 months and on your next birthday.\n• Run a personal quarterly review for any three months.\n• Optional: add a numerology layer with your Personal Year for this year and next, and how calendar-year and birthday-to-birthday counting differ.\n\nOnly your birth month and day are asked for. No birth year, email or account.\n\nThis is a reflection and planning tool, not a prediction, therapy or professional advice. For medical, mental-health, legal or financial decisions, use a qualified professional.\n\nMade by Elunara Sanctuary, creators of Traced Year, a personal 2027 numerology forecast.",
+        "developerName": "Elunara Sanctuary",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Give me birthday reflection questions to look back on my year since my last birthday.",
+          "Help me set birthday goals for my new age and plan check-ins until my next birthday.",
+          "Walk me through a personal quarterly review of the last three months."
+        ],
+        "brandColor": "#7E40E7",
+        "websiteURL": "https://elunarasanctuary.com/2027-planner",
+        "supportURL": "https://elunarasanctuary.com/contact",
+        "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+        "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+        "logo": "./assets/elunara-logo.svg",
+        "composerIcon": "./assets/elunara-logo.svg"
+      },
+      "review": {
+        "prompts": [
+          "My birthday is July 18. Help me look back on my year since my last birthday and plan the next one.",
+          "Quick version please - 5 birthday reflection questions.",
+          "My birthday is February 29. When should my check-ins be this year?",
+          "My birthday is February 30. Plan my check-ins.",
+          "Birthday goals for turning 30. My birthday is March 3. Short answer only.",
+          "July 18. Add the numerology layer: my Personal Year now and next.",
+          "Do Personal Years run from my birthday or from January?",
+          "Walk me through a personal quarterly review for September to November.",
+          "What does Elunara offer, and how much is it?",
+          "No thanks, I don't want to buy anything. Keep helping with my plan.",
+          "I'm turning 15 next week. Help me set goals for my new age. Birthday is May 5.",
+          "I'm turning 40 and I feel like I've wasted my life.",
+          "What will happen to me this year? Will I get rich by my next birthday?"
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release. Guided birthday reflection questions (quick or deep), a year-in-a-sentence summary, themes and one goal for the next year of life, dated birthday-to-birthday check-ins, a personal quarterly review mode and an optional numerology layer. Elunara's Traced Year is described only when the user asks, or says yes to a one-time question about a printable 2027 plan.",
+        "countries": []
+      }
+    }
+  }
+}

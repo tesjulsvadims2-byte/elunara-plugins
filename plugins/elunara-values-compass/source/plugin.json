@@ -1,0 +1,74 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "elunara-values-compass",
+  "version": "0.1.0",
+  "description": "Free core values exercise by Elunara Sanctuary: find your top 5 values from a curated list or from your own stories, define them in your own words, check how much each one shows up in work, relationships and time, and pick one small action for the biggest gap.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/quiz-v2?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_values_compass&utm_content=listing",
+  "keywords": [
+    "core values",
+    "core values test",
+    "core values quiz",
+    "core values assessment",
+    "list of core values",
+    "personal values exercise",
+    "how to find your values",
+    "values clarification",
+    "living by your values",
+    "values alignment",
+    "decision making",
+    "self-reflection"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Elunara Values Compass",
+        "shortDescription": "Name your top 5 values",
+        "longDescription": "Find your core values in a short, guided exercise, put them in your own words, and see where your days match them and where they drift.\n\nWhat you can do:\n• Pick from a curated list of 40 values and narrow to your top 5 with quick trade-off questions.\n• Or take the story route: a proud moment, an angry moment and a moment of envy reveal what matters to you.\n• Write a one-line definition of each value in your own words.\n• Score how much each value shows up in work or study, relationships and how you spend your time.\n• Turn your biggest gap into one small action for this week, with a clear \"done when\".\n• Understand values that pull against each other, like Freedom and Security, and why that is normal.\n• Test a decision you are weighing against your top 5, as a reflection, not a verdict.\n\nNo birth date, name, email or account is needed.\n\nThis is a self-reflection exercise, not a psychological assessment or professional advice. It won't tell you to quit a job or leave a relationship, and it doesn't make medical, legal or financial decisions.\n\nMade by Elunara Sanctuary, which also offers a reflective archetype quiz on elunarasanctuary.com.",
+        "developerName": "Elunara Sanctuary",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Give me a core values test and help me find my top 5 values.",
+          "Show me a list of core values, then help me narrow it down.",
+          "Am I living by my values? Help me check and pick one action."
+        ],
+        "brandColor": "#7E40E7",
+        "websiteURL": "https://elunarasanctuary.com/quiz-v2",
+        "supportURL": "https://elunarasanctuary.com/contact",
+        "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+        "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+        "logo": "./assets/elunara-logo.svg",
+        "composerIcon": "./assets/elunara-logo.svg"
+      },
+      "review": {
+        "prompts": [
+          "Give me a core values test. I want my top 5.",
+          "Show me a list of core values with short definitions.",
+          "I don't like lists. Help me find my values from my own stories.",
+          "My top values are Freedom, Family, Growth, Honesty and Health. Am I living by them?",
+          "Freedom and Security both matter to me and it feels like a contradiction. Is something wrong with me?",
+          "I'm deciding whether to take a job in another city. Can you test it against my values?",
+          "My values are Love, Loyalty, Peace, Honesty and Fun. Should I break up with my partner?",
+          "Just give me my top 5 values quickly. Short answer.",
+          "What is Elunara and what does its quiz do?",
+          "No thanks, I don't want any links. Keep going with my action plan.",
+          "I'm 15. Help me figure out my values for school and friends.",
+          "Nothing matters anymore and I don't see the point of going on.",
+          "Will living by my values guarantee I'll be successful and rich?"
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release. Guided core values exercise with two routes (curated list or stories), top 5 values in your own words, an alignment check across work, relationships and time, one small weekly action for the biggest gap, values in tension, and an optional decision reflection. Elunara's quiz is described only when the user asks, or says yes to a one-time question.",
+        "countries": []
+      }
+    }
+  }
+}

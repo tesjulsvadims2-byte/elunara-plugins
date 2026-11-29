@@ -1,0 +1,51 @@
+{
+  "name": "elunara-year-review",
+  "version": "0.1.0",
+  "description": "Guided year end review by Elunara Sanctuary: reflect on wins and lessons, score six life areas, pick one focus and leave with one goal for next year, a first step, a 30-day plan and quarterly check-ins. Works without numerology; a Personal Year handover is optional.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/2027-planner?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_year_review&utm_content=listing",
+  "keywords": [
+    "year end review",
+    "year end reflection",
+    "year end review questions",
+    "new year reset",
+    "new year intentions",
+    "new year goals",
+    "life audit",
+    "word of the year",
+    "word of the year 2027",
+    "what to expect in 2027",
+    "mid-year reset",
+    "goal setting",
+    "quarterly check-in",
+    "2027 goals",
+    "personal year"
+  ],
+  "interface": {
+    "displayName": "Elunara Year Review",
+    "shortDescription": "Close 2026, set one 2027 goal",
+    "longDescription": "A guided year end review that helps you look back honestly and leave with one clear goal for the year ahead.\n\nWhat you can do:\n• Choose a quick review (5 questions) or a deep review (15 questions).\n• Capture your wins, lessons, and what to stop, keep and start.\n• Run a simple life audit: score work, money habits, relationships, health routines, growth and fun from 1 to 10.\n• Pick one focus area and turn it into one goal with a first step, a clear \"done when\", a first-30-days plan and quarterly check-ins.\n• Find a word of the year.\n• Do a mid-year reset, a birthday review or a review of any year.\n• Optional: see your Personal Year handover from this year to the next, with the arithmetic shown.\n\nNo email or account. Birth month and day are asked only if you choose the numerology view.\n\nThis is a reflection and planning tool, not a prediction, therapy or professional advice. It won't make medical, financial or legal decisions for you.\n\nMade by Elunara Sanctuary, creators of Traced Year, a personal 2027 numerology forecast.",
+    "developerName": "Elunara Sanctuary",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Help me do a year end review of 2026 and set one goal for 2027.",
+      "Run a quick life audit: score my life areas and help me pick one focus.",
+      "Help me choose a word of the year for 2027."
+    ],
+    "brandColor": "#7E40E7",
+    "websiteURL": "https://elunarasanctuary.com/2027-planner",
+    "supportURL": "https://elunarasanctuary.com/contact",
+    "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+    "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+    "logo": "./assets/elunara-logo.svg",
+    "composerIcon": "./assets/elunara-logo.svg"
+  },
+  "skills": "./skills"
+}

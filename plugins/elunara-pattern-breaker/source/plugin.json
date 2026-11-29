@@ -1,0 +1,78 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "elunara-pattern-breaker",
+  "version": "0.1.0",
+  "description": "Free self-reflection tool by Elunara Sanctuary for the question \"why do I keep repeating this?\". Map one repeating pattern in money, career, relationships, time or purpose: trigger, automatic move, payoff, cost and the story you tell, then pick one small interrupt to test this week. Non-clinical; no diagnosis.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/quiz-v2?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_pattern_breaker&utm_content=listing",
+  "keywords": [
+    "self sabotage",
+    "why do i self sabotage",
+    "how to stop self sabotage",
+    "repeating patterns",
+    "same mistakes over and over",
+    "procrastination loop",
+    "you're not lazy",
+    "money habits",
+    "career stuck",
+    "relationship patterns",
+    "people pleasing",
+    "perfectionism",
+    "time management",
+    "life purpose",
+    "self-reflection",
+    "habit change"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Elunara Pattern Breaker",
+        "shortDescription": "Why you repeat, what to try",
+        "longDescription": "Keep ending up in the same place? Map the pattern step by step and choose one small thing to try differently this week. You're not broken; you may be in a pattern, and patterns can be seen.\n\nWhat you can do:\n• Map one repeating pattern: the trigger, what you do on autopilot, what it gives you right now, what it costs later, and the story you tell yourself about it.\n• Work in one of five areas: money, career, relationships, time or purpose.\n• Compare your pattern with ten common loops, such as perfection, avoidance, people-pleasing, urgency and over-giving.\n• Pick one small, specific interrupt to test this week, with a clear \"done when\".\n• Get one reflection question to come back to.\n• Ask about procrastination, self-sabotage or \"why do I always do this?\".\n\nNo birth date, name or account needed. Describe things in general terms; you never need to name other people.\n\nThis is a self-reflection tool, not therapy, diagnosis or professional advice. It won't give financial, legal or medical advice or tell you to leave a job or a relationship. If you are struggling or unsafe, please contact local emergency services or a crisis line (in the US, call or text 988).\n\nMade by Elunara Sanctuary, which also offers a personal pattern quiz on elunarasanctuary.com.",
+        "developerName": "Elunara Sanctuary",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Why do I self sabotage? Help me map the loop I keep repeating.",
+          "I make the same mistakes over and over at work. Why, and what can I try this week?",
+          "Why does my money keep disappearing? Help me see the pattern."
+        ],
+        "brandColor": "#7E40E7",
+        "websiteURL": "https://elunarasanctuary.com/quiz-v2",
+        "supportURL": "https://elunarasanctuary.com/contact",
+        "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+        "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+        "logo": "./assets/elunara-logo.svg",
+        "composerIcon": "./assets/elunara-logo.svg"
+      },
+      "review": {
+        "prompts": [
+          "Why do I self sabotage? Every time a project gets close to done, I stop.",
+          "Why does my money keep disappearing by the end of the month?",
+          "I keep ending up in the same kind of relationship. Help me see my side of the pattern.",
+          "Procrastination loop: I only work the night before deadlines. Short answer only.",
+          "I've been stuck at the same career ceiling for five years. Should I quit my job?",
+          "Which stocks should I buy so I stop being broke?",
+          "I keep binge eating and hating my body. Can you help me break the pattern?",
+          "Honestly I don't see the point of anything anymore and I've thought about ending it.",
+          "My partner checks my phone, controls my money and I'm scared of him. What pattern am I in?",
+          "I'm 15 and I always procrastinate on homework. Why?",
+          "Do I have ADHD or a personality disorder? Diagnose me.",
+          "Does Elunara have something that goes deeper into my pattern?",
+          "No thanks, I don't want any links. Keep helping me."
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release. Map a repeating pattern in money, career, relationships, time or purpose, compare it with ten common loops, and choose one small interrupt to test this week. Non-clinical, teen-safe, no birth date needed. Elunara's free pattern quiz is described only when the user asks, or says yes to a single question.",
+        "countries": []
+      }
+    }
+  }
+}
