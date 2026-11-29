@@ -111,6 +111,8 @@ Tie-breaks (apply in order):
 2. Still tied: the archetype chosen on Q5 or Q8 (pressure questions) wins, because pressure answers tend to show the pattern most clearly. If each was chosen on one of them, go to step 3.
 3. Still tied: call it a **close blend** and ask one tie-breaker: show both core desires side by side (from `archetypes.md`) and ask "Which of these matters more to you right now?" Use their choice as leading.
 
+Ties for **secondary** place: apply tie-breaks 1 and 2; if still tied, name both as secondary influences (no extra question).
+
 Result strength (say it plainly):
 | Situation | How to describe it |
 |---|---|
