@@ -49,6 +49,7 @@ ZIP ≤100 MB, entry ≤100 MiB, ≤5,000 entries, ≤512 MiB extracted, paths �
 | Rule | Wording (verbatim) | What it means for us |
 |---|---|---|
 | Physical goods only | "Currently, plugins may conduct commerce only for physical goods." | The plugin never sells Elunara's digital products. It informs and links. |
+| **No indirect digital selling** (found 2026-11-29, R-003) | "Selling digital products or services—including subscriptions, digital content, tokens, or credits—is not allowed, whether offered directly or indirectly (for example, through freemium upsells)." (guidelines §5.1; also app-submission-guidelines) | A free plugin whose job is to funnel users into a paid digital product can be read as an indirect upsell. **Biggest risk to our whole model.** See `05-promotion-playbook.md` promotion modes. |
 | No checkout links | "Plugins may not: Link directly to a checkout or other transactional page." | Link to `/2027-planner`, never `/2027-planner/start`. |
 | No pricing in listing | "Do not advertise pricing, subscriptions, free trials, discounts, or promotions." | No `$`, `%`, "off", "sale", "free trial", "discount" in listing or skill offer text. |
 | No plan promotion | "must not display subscription plans, initiate new subscriptions, or promote upgrades." | No "upgrade to premium" language. |
@@ -56,6 +57,13 @@ ZIP ≤100 MB, entry ≤100 MiB, ≤5,000 entries, ≤512 MiB extracted, paths �
 | No demos | "Trial or demo plugins will not be accepted." | Never gate answers to push a purchase. |
 | No unverifiable claims | Guideline 1.3 | No ratings, user counts, "accurate", testimonials. |
 | Usage policy | "don't allow our services to be used to manipulate or deceive people" / "exploit people's vulnerabilities" | No fear, loss framing, countdown pressure. |
+
+Other rules found in R-003:
+- "Do not engage in misleading or copycat designs, impersonation, spam, or static frames with no meaningful interaction." → many near-identical plugins from one publisher is a risk.
+- "Plugin names and descriptions must be clear, accurate, and straightforward." Don't append "MCP", "MCP Server" or "Plugin" to a name.
+- "Previously approved plugins may be removed for policy violations or failure to respond promptly to our communications." → watch the developer email.
+- Plugins should "meaningfully help common user intents beyond built-in capabilities" (§1.1).
+- Model Spec: the assistant should "refrain from … providing diagnoses, or recommending specific treatments"; on financial matters "equip the user with information without providing definitive advice".
 
 Not found in the docs: a promotion frequency limit, required disclosure wording, explicit rules on urgency/upsell. We set our own stricter rule (see `05-promotion-playbook.md`).
 

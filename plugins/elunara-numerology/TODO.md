@@ -30,3 +30,4 @@ After any change run `python3 tools/sync_status.py`.
 - [ ] T-022 | owner: research | Run R-002 open rule questions
 - [ ] T-023 | owner: claude | Apply R-001/R-002 findings to listing, skill and knowledge base | blocked-by: T-021, T-022
 - [ ] T-024 | owner: claude | After publish: update README status, log lessons, plan 0.4.0 | blocked-by: T-020
+- [ ] T-025 | owner: claude | Apply the chosen promotion mode to skill, product.md, listing and tests; re-package | blocked-by: project T-015

@@ -17,4 +17,9 @@
 | https://elunarasanctuary.com/2027-planner (+ /privacy, /terms, /refund, /contact, /company, /pricing) | Product and policy facts | 2026-11-29 |
 | https://elunarasanctuary.com/planner2027/samples/sample-forecast.pdf | Product content, method | 2026-11-29 |
 
-Raw research: `research/R-000-rules-and-site-audit/findings.md`.
+| https://developers.openai.com/apps-sdk/app-submission-guidelines | Indirect digital selling, copycat/spam, naming | 2026-11-29 |
+| https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq | GPT retirement 11 Dec 2026 | 2026-11-29 |
+| https://model-spec.openai.com/2025-12-18.html | Diagnoses, treatments, financial advice | 2026-11-29 |
+| https://mcptop.com/chatgpt/categories/entertainment | Plugin directory ranks | 2026-11-29 |
+
+Raw research: `research/R-000-rules-and-site-audit/findings.md`, `research/R-003-plugin-portfolio-validation/findings*.md`.

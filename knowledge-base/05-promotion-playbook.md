@@ -2,6 +2,17 @@
 
 The rules (`02-rules-and-limits.md` §5) allow a plugin to *inform* about a product and link to an informational page. They forbid selling digital goods in the plugin, prices, discounts, checkout links and being an ad. Our house rules below are stricter than OpenAI's, on purpose.
 
+## Promotion modes (choose per plugin; decided 2026-11-29 after R-003)
+OpenAI bans selling digital products "directly or indirectly (for example, through freemium upsells)". How strongly a plugin points to Elunara is a risk dial:
+
+| Mode | What the plugin does | Review risk | Sales pull |
+|---|---|---|---|
+| **A. Brand only** | Listing says "Made by Elunara Sanctuary" + websiteURL. In chat, never mentions products. Links only to free Elunara articles/calculators when they genuinely help. | Lowest | Low (brand awareness, site visits) |
+| **B. Reactive** | As A, plus: if the user asks about Elunara or how to go deeper, answer honestly with the info-page link. Never brings it up first. | Low | Medium |
+| **C. One proactive mention** | As B, plus one unprompted mention per chat at a relevant moment. | Medium–high (may be read as an upsell) | Highest |
+
+Default for first submissions: **B (reactive)**. Move to C only after an approval, if at all.
+
 ## The model: "useful first, one honest pointer"
 1. The plugin fully answers the user for free. No gating, no "preview only".
 2. The default answer is compact. The paid product is the deep, structured, printable version. That difference is real, not artificial.

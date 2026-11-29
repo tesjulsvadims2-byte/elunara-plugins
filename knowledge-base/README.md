@@ -14,6 +14,7 @@ Source of truth for building Elunara ChatGPT plugins. Every fact carries a sourc
 | `08-lessons-learned.md` | Mistakes, surprises, changed rules |
 | `09-product-context.md` | **Both Elunara products in depth** (self-contained; paste into any AI chat for brainstorming) |
 | `10-search-demand.md` | Google Search Console demand by topic, top queries and pages (use for names, keywords, starters) |
+| `11-competitors.md` | Plugins and GPTs in our topics; GPT retirement on 11 Dec 2026 |
 | `sources.md` | Every source URL and when it was last checked |
 
 Last full review: 2026-11-29 (from research R-000).
