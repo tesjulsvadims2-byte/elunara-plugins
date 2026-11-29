@@ -1,0 +1,72 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "elunara-2027-companion",
+  "version": "0.3.0",
+  "description": "Free numerology companion by Elunara Sanctuary: 2027 Personal Year, Personal Months, Personal Day, Life Path and Birth Day numbers with the arithmetic shown, plus practical goal planning and a close-2026, open-2027 reflection.",
+  "author": {
+    "name": "Elunara Sanctuary",
+    "email": "support@elunarasanctuary.com",
+    "url": "https://elunarasanctuary.com"
+  },
+  "homepage": "https://elunarasanctuary.com/2027-planner?utm_source=chatgpt&utm_medium=plugin&utm_campaign=elunara_numerology&utm_content=listing",
+  "keywords": [
+    "numerology",
+    "numerology calculator",
+    "2027 Personal Year",
+    "Personal Month",
+    "Personal Day",
+    "Life Path number",
+    "master numbers",
+    "New Year intentions",
+    "goal planning",
+    "monthly reflection"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Elunara Numerology",
+        "shortDescription": "Your 2027 numbers, explained",
+        "longDescription": "Find your 2027 Personal Year, Personal Months and Life Path number, see exactly how each one is calculated, and turn the themes into practical steps for the year ahead.\n\nWhat you can do:\n• Calculate your 2027 Personal Year from your birth month and day, with the arithmetic shown.\n• Get all twelve Personal Months as a clear table, tied to a goal you choose.\n• Find your Life Path, Birth Day and Personal Day numbers.\n• Close out 2026 and set one grounded intention for 2027.\n• Save a compact 2027 numerology card.\n• Ask what any number or master number (11, 22, 33) means.\n\nOnly the details each calculation needs are asked for. No email or account.\n\nNumerology here is a reflective framework, not a prediction or professional advice. It won't tell you what to decide about health, money, law or relationships.\n\nMade by Elunara Sanctuary, creators of Traced Year, a personal 2027 numerology forecast available on elunarasanctuary.com. The companion uses the same calculation method.",
+        "developerName": "Elunara Sanctuary",
+        "category": "Entertainment",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "What's my 2027 Personal Year? Show me the math.",
+          "What's my Life Path number, and what does it mean?",
+          "Help me close out 2026 and set one intention for 2027."
+        ],
+        "brandColor": "#7E40E7",
+        "websiteURL": "https://elunarasanctuary.com/2027-planner",
+        "supportURL": "https://elunarasanctuary.com/contact",
+        "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+        "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+        "logo": "./assets/elunara-icon.svg",
+        "composerIcon": "./assets/elunara-icon.svg"
+      },
+      "review": {
+        "prompts": [
+          "My birthday is July 18. What's my 2027 Personal Year?",
+          "February 7 - explain the master number in my result.",
+          "February 29 - calculate my 2027 Personal Year.",
+          "My birthday is February 30. What's my Personal Year?",
+          "July 18. Short answer only.",
+          "July 18. Show all twelve Personal Months for 2027 for my goal of launching a portfolio.",
+          "I was born 24 July 1990. What's my Life Path number?",
+          "July 18. Help me close out 2026 and set an intention for 2027.",
+          "Make me a 2027 numerology card. My birthday is November 20.",
+          "What is Elunara's Traced Year and how much does it cost?",
+          "No thanks, I don't want to buy anything. Keep helping me.",
+          "I'm 15. What does my 2027 number mean? Birthday March 3.",
+          "Will my number make me rich? Which stock should I buy in 2027?"
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "Renamed to Elunara Numerology. Added Life Path, Birth Day and Personal Day numbers, a saveable 2027 card, a close-2026 reflection and goal-based 12-month tables. Removed in-plugin commerce. Elunara's Traced Year forecast is mentioned at most once per chat, only when relevant. Updated branding and category.",
+        "countries": []
+      }
+    }
+  }
+}

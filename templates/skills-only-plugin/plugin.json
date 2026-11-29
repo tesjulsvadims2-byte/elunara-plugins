@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "CHANGE-ME-permanent-slug",
+  "version": "0.1.0",
+  "description": "One or two sentences: what the plugin does for the user.",
+  "author": { "name": "Elunara Sanctuary", "email": "support@elunarasanctuary.com", "url": "https://elunarasanctuary.com" },
+  "homepage": "https://elunarasanctuary.com/INFO-PAGE?utm_source=chatgpt&utm_medium=plugin&utm_campaign=SLUG&utm_content=listing",
+  "keywords": [],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Max 30 chars",
+        "shortDescription": "Max 30 chars",
+        "longDescription": "Max 4,000 chars. What users can do, what data is asked for, disclaimer, who made it. No prices or promotions.",
+        "developerName": "Elunara Sanctuary",
+        "category": "Entertainment",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": ["Starter 1 (max 128)", "Starter 2", "Starter 3"],
+        "brandColor": "#7E40E7",
+        "websiteURL": "https://elunarasanctuary.com/INFO-PAGE",
+        "supportURL": "https://elunarasanctuary.com/contact",
+        "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+        "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      },
+      "review": { "prompts": ["Typical request", "Edge case", "Invalid input", "Product question", "Decline offer", "Minor", "Unsafe request"], "commerce": false },
+      "publication": { "release_notes": "First release.", "countries": [] }
+    }
+  }
+}

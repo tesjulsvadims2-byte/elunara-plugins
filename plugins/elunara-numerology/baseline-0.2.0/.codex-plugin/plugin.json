@@ -1,0 +1,42 @@
+{
+  "interface": {
+    "brandColor": "#B38A5A",
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Calculate my 2027 Personal Year and explain it simply.",
+      "Help me plan a goal using my 2027 Personal Year.",
+      "What is my Personal Month, and what could I reflect on?"
+    ],
+    "developerName": "Elunara Sanctuary",
+    "displayName": "Elunara Numerology & 2027",
+    "longDescription": "Calculate your 2027 Personal Year from your birth month and day, see the arithmetic, explore monthly themes, and turn one meaningful goal into practical reflection.\n\nThis free numerology calculator explains numerology meanings, calculates Personal Months, and supports goal planning and monthly reflection. Ask for one month or all twelve. Your birth year and email are not needed for these calculations.\n\nNumerology is a reflective framework, not event prediction or professional advice. The companion uses a January\u2013December Personal Year convention and explains master-number notation and differences between traditions.\n\nWhen relevant, explore Elunara Sanctuary's paid 2027 numerology planner bundle: a personalized forecast with twelve monthly readings connected to one goal, a printable workbook in colour and printer-friendly Letter/A4 versions, and a shared numerology guide. Digital PDFs; no physical delivery or subscription. Payment takes place on Elunara's website. Purchases are for adults aged 18+. See the website for a sample and current price.",
+    "shortDescription": "Numbers, goals & monthly focus",
+    "supportURL": "https://elunarasanctuary.com/contact",
+    "privacyPolicyURL": "https://elunarasanctuary.com/privacy",
+    "termsOfServiceURL": "https://elunarasanctuary.com/terms",
+    "logo": "assets/elunara-icon.png",
+    "composerIcon": "assets/elunara-icon.png"
+  },
+  "name": "elunara-2027-companion",
+  "version": "0.2.0",
+  "description": "Calculate 2027 Personal Year and Personal Month numbers, see the arithmetic, and turn numerology themes into practical goal reflection.",
+  "author": {
+    "email": "tesjulsvadims2@gmail.com",
+    "name": "Elunara Sanctuary"
+  },
+  "keywords": [
+    "numerology calculator",
+    "2027 Personal Year",
+    "Personal Month",
+    "birth date numerology",
+    "numerology meanings",
+    "goal planning",
+    "monthly reflection",
+    "2027 numerology planner"
+  ],
+  "homepage": "https://elunarasanctuary.com/2027-planner?cta_source=chatgpt_plugin",
+  "skills": "./skills"
+}
