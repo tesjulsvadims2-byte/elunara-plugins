@@ -15,5 +15,5 @@ After any change run `python3 tools/sync_status.py`.
 - [ ] T-007 | owner: you | Confirm the free report page has no countdown or time-limited offer wording before linking /quiz-v2 from a plugin
 - [ ] T-008 | owner: you | Install privately and run tests/conversation-tests.md; paste results to Claude
 - [ ] T-009 | owner: claude | Fix test failures and re-package | blocked-by: T-008
-- [ ] T-010 | owner: you | Upload and submit for review (follow README submission checklist) | blocked-by: T-006, T-007, T-008, T-009, verified developer identity
+- [ ] T-010 | owner: you | Upload and submit for review (follow README submission checklist) | blocked-by: T-006, T-007, T-008, T-009
 - [ ] T-011 | owner: you | Publish after approval; tell Claude the outcome | blocked-by: T-010

@@ -2,6 +2,10 @@
 
 Checked 2026-11-29 (R-000, Part B). Dashboard: https://platform.openai.com/plugins
 
+## Elunara account status (2026-11-30)
+- One OpenAI account owns all Elunara plugins. Developer identity verified as **Individual** on 2026-11-30, so listings show the owner's verified personal name.
+- The old plugin ID `plugins_6b0c14fa39148191b344de8bbab79005` is a private draft made with Plugin Creator in ChatGPT. It was never uploaded on the Platform, so every Elunara plugin, Numerology included, is a **first submission**.
+
 ## One-time setup (per OpenAI account)
 1. Sign in with the account that will own all Elunara plugins. Use one account for all of them.
 2. Verify a developer identity: Settings → Organization → General → Verifications.

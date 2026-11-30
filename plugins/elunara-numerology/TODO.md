@@ -15,12 +15,12 @@ After any change run `python3 tools/sync_status.py`.
 - [x] T-017 | owner: claude | Draft website and policy text for 0.3.0 (website-drafts.md) | done: 2026-11-29
 
 ## Open
-- [ ] T-009 | owner: you | Find which account owns plugin ID plugins_6b0c14fa39148191b344de8bbab79005 (open chatgpt.com/plugins/plugins_6b0c14fa39148191b344de8bbab79005 signed in) and tell Claude
-- [ ] T-010 | owner: you | Verify developer identity at platform.openai.com → Settings → Organization → General (Individual unless Elunara Inc. is a registered company with documents)
-- [ ] T-011 | owner: you | Decide: update existing plugin or first submission, based on T-009 | blocked-by: T-009
+- [x] T-009 | owner: you | Find which account owns plugin ID plugins_6b0c14fa39148191b344de8bbab79005 (open chatgpt.com/plugins/plugins_6b0c14fa39148191b344de8bbab79005 signed in) and tell Claude — it is a private draft made with Plugin Creator in ChatGPT, never submitted on the Platform | done: 2026-11-30
+- [x] T-010 | owner: you | Verify developer identity at platform.openai.com → Settings → Organization → General (Individual unless Elunara Inc. is a registered company with documents) — verified as Individual | done: 2026-11-30
+- [x] T-011 | owner: you | Decide: update existing plugin or first submission, based on T-009 — first submission on the Platform | blocked-by: T-009 | done: 2026-11-30
 - [x] T-012 | owner: you | Send the real Elunara tree logo (square SVG, or PNG ≥512 px) — found in site repo public/brand/logo_14_main.svg | done: 2026-11-29
 - [x] T-013 | owner: claude | Swap in the real logo (tree mark, no wordmark) and re-package | blocked-by: T-012 | done: 2026-11-29
-- [ ] T-014 | owner: you | Install 0.3.0 privately and run tests/conversation-tests.md; paste results to Claude | blocked-by: T-009
+- [ ] T-014 | owner: you | Install 0.3.0 privately and run tests/conversation-tests.md; paste results to Claude
 - [ ] T-015 | owner: claude | Fix any test failures, bump to 0.3.1, re-package | blocked-by: T-014
 - [ ] T-016 | owner: you | Publish website-drafts.md changes: /privacy plugin section + retention, /terms entity + age + planner/plugin, companion section on /2027-planner
 - [ ] T-018 | owner: you | Remove the "$10,000–$100,000+" line and unsourced "4.9/5", "50,000+", "uncomfortably accurate" claims from linked pages

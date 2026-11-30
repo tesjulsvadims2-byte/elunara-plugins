@@ -14,5 +14,5 @@ After any change run `python3 tools/sync_status.py`.
 - [ ] T-006 | owner: you | Install privately and run tests/conversation-tests.md; paste results to Claude
 - [ ] T-007 | owner: claude | Fix test failures and re-package | blocked-by: T-006
 - [ ] T-008 | owner: you | Decide whether Traced Year stays the ask-first target, or switch to the free quiz or a 2028 product once 2027 birthdays no longer overlap
-- [ ] T-009 | owner: you | Upload and submit for review (follow README submission checklist) | blocked-by: T-006, T-007, project developer identity verification
+- [ ] T-009 | owner: you | Upload and submit for review (follow README submission checklist) | blocked-by: T-006, T-007
 - [ ] T-010 | owner: you | Publish after approval; tell Claude the outcome | blocked-by: T-009

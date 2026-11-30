@@ -32,9 +32,9 @@ Free numerology companion in ChatGPT. Promotes **Traced Year 2027** (elunarasanc
 | `CHANGELOG.md` | Version history |
 | `baseline-0.2.0/`, `history/` | Previous version, read-only |
 
-## Submission checklist (when T-009, T-010, T-014, T-016 are done)
+## Submission checklist (when T-014, T-016 are done)
 1. `python3 tools/package_plugin.py plugins/elunara-numerology` → 0 errors.
-2. platform.openai.com/plugins → existing plugin → **Upload plugin to make changes** (or **Upload new or existing plugin** for a first submission) → drop the ZIP.
+2. platform.openai.com/plugins → **Upload new or existing plugin** (first submission — the old Plugin Creator draft was never on the Platform) → drop the ZIP.
 3. Fix automated findings. If any need a package change, tell Claude.
 4. Select the verified identity. Check: display name, subtitle, icon, category Entertainment, four URLs, countries = all.
 5. Complete attestations truthfully.
